@@ -1,8 +1,8 @@
 ARG RUNTIME_IMAGE=debian:bookworm-slim
 FROM --platform=$BUILDPLATFORM python:3.15-slim AS models
 
-ARG MODELS_BASE_URL=""
-ARG PROFILE=all
+ARG MODELS_BASE_URL="https://github.com/M1chlCZ/nsfw_sherlock/releases/download/models-v1"
+ARG PROFILE=balanced
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends bash ca-certificates curl \
